@@ -26,12 +26,12 @@ x install pygments
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.5 / 10**
+总评分: **5.2 / 10**
 
 评分最低的几项:
 
+- **Maintained** (0/10) — 1 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Maintained** (3/10) — 4 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 3
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
@@ -47,35 +47,22 @@ x install pygments
 
 ## 流行度
 
-- **Star**: 2,226 · **Fork**: 980 · **开放 issue**: 1,960 · **贡献者**: 784
+- **Star**: 2,226 · **Fork**: 986 · **开放 issue**: 1,960 · **贡献者**: 784
 
 ## 累计统计
 
-- **发布数**: 37 · **已合并 PR**: 928 · **开放 PR**: 410 · **已关闭 issue**: 1518 · **开放 issue**: 442 · **提交数**: 7276
+- **发布数**: 37 · **已合并 PR**: 928 · **开放 PR**: 417 · **已关闭 issue**: 1518 · **开放 issue**: 442 · **提交数**: 7276
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 65 | 0 | 2 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 173 | 0 | 8 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 208 | 0 | 14 | 0 |
-| last180d | 2026-06-03 | 1 | 54 | 269 | 2 | 23 | 0 |
-| 360d | 2025-12-05 | 2 | 112 | 303 | 30 | 31 | 0 |
-| last720d | 2024-12-10 | 5 | 152 | 346 | 65 | 64 | 321 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/pygments) 上共有 **51** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**46** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.20.0` | ⚠️ outdated |
-| Debian 14 | `2.20.0` | ⚠️ outdated |
-| Debian 13 | `2.18.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.19.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.17.2` | ⚠️ outdated |
-| Homebrew | `2.21.0` | ✅ latest |
+| 30d | 2026-11-02 | 0 | 0 | 69 | 0 | 2 | 0 |
+| last60d | 2026-10-03 | 0 | 0 | 175 | 0 | 8 | 0 |
+| 90d | 2026-09-03 | 0 | 0 | 213 | 0 | 14 | 1 |
+| last180d | 2026-06-05 | 1 | 54 | 276 | 2 | 23 | 79 |
+| 360d | 2025-12-07 | 2 | 112 | 310 | 29 | 31 | 190 |
+| last720d | 2024-12-12 | 5 | 152 | 353 | 65 | 65 | 321 |
 
 ## 改进这些数据
 
@@ -86,4 +73,4 @@ pygments 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:23:50Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T23:34:00Z._

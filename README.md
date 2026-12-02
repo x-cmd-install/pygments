@@ -26,12 +26,12 @@ Total: **179,885** lines of code across **447** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.5 / 10**
+Overall score: **5.2 / 10**
 
 Lowest-scoring checks:
 
+- **Maintained** (0/10) — 1 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Maintained** (3/10) — 4 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 3
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -47,35 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,226 · **Forks**: 980 · **Open issues**: 1,960 · **Contributors**: 784
+- **Stars**: 2,226 · **Forks**: 986 · **Open issues**: 1,960 · **Contributors**: 784
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 928 · **Open PRs**: 410 · **Closed issues**: 1518 · **Open issues**: 442 · **Commits**: 7276
+- **Releases**: 37 · **Merged PRs**: 928 · **Open PRs**: 417 · **Closed issues**: 1518 · **Open issues**: 442 · **Commits**: 7276
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 65 | 0 | 2 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 173 | 0 | 8 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 208 | 0 | 14 | 0 |
-| last180d | 2026-06-03 | 1 | 54 | 269 | 2 | 23 | 0 |
-| 360d | 2025-12-05 | 2 | 112 | 303 | 30 | 31 | 0 |
-| last720d | 2024-12-10 | 5 | 152 | 346 | 65 | 64 | 321 |
-
-## Distribution status
-
-Reported by **51** distros on [repology.org](https://repology.org/project/pygments). **3** are ✅ on the latest upstream release, **46** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.20.0` | ⚠️ outdated |
-| Debian 14 | `2.20.0` | ⚠️ outdated |
-| Debian 13 | `2.18.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.19.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.17.2` | ⚠️ outdated |
-| Homebrew | `2.21.0` | ✅ latest |
+| 30d | 2026-11-02 | 0 | 0 | 69 | 0 | 2 | 0 |
+| last60d | 2026-10-03 | 0 | 0 | 175 | 0 | 8 | 0 |
+| 90d | 2026-09-03 | 0 | 0 | 213 | 0 | 14 | 1 |
+| last180d | 2026-06-05 | 1 | 54 | 276 | 2 | 23 | 79 |
+| 360d | 2025-12-07 | 2 | 112 | 310 | 29 | 31 | 190 |
+| last720d | 2024-12-12 | 5 | 152 | 353 | 65 | 65 | 321 |
 
 ## Improve this data
 
@@ -86,4 +73,4 @@ Install metadata for pygments lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:23:47Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:33:55Z._
