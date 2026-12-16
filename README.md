@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,232 · **Forks**: 1,020 · **Open issues**: 1,974 · **Contributors**: 783
+- **Stars**: 2,233 · **Forks**: 1,020 · **Open issues**: 1,974 · **Contributors**: 783
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 112 | 1 | 14 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 177 | 1 | 18 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 256 | 1 | 22 | 1 |
-| last180d | 2026-06-18 | 1 | 49 | 334 | 3 | 36 | 77 |
-| 360d | 2025-12-20 | 2 | 111 | 368 | 30 | 44 | 189 |
-| last720d | 2024-12-25 | 5 | 150 | 411 | 66 | 78 | 321 |
+| 30d | 2026-11-16 | 0 | 0 | 109 | 1 | 14 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 174 | 1 | 18 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 256 | 1 | 22 | 1 |
+| last180d | 2026-06-19 | 1 | 48 | 334 | 3 | 36 | 77 |
+| 360d | 2025-12-21 | 2 | 111 | 368 | 30 | 44 | 189 |
+| last720d | 2024-12-26 | 5 | 150 | 411 | 66 | 78 | 319 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for pygments lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:30:17Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:08:22Z._
