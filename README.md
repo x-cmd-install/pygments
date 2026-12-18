@@ -51,31 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 928 · **Open PRs**: 486 · **Closed issues**: 1519 · **Open issues**: 455 · **Commits**: 7276
+- **Releases**: 37 · **Merged PRs**: 928 · **Open PRs**: 487 · **Closed issues**: 1519 · **Open issues**: 455 · **Commits**: 7276
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 119 | 1 | 14 | 0 |
-| last60d | 2026-10-18 | 0 | 0 | 179 | 1 | 17 | 0 |
-| 90d | 2026-09-18 | 0 | 0 | 266 | 1 | 22 | 1 |
-| last180d | 2026-06-20 | 1 | 48 | 344 | 3 | 36 | 77 |
-| 360d | 2025-12-22 | 2 | 111 | 377 | 30 | 44 | 189 |
-| last720d | 2024-12-27 | 5 | 150 | 421 | 66 | 78 | 319 |
-
-## Distribution status
-
-Reported by **51** distros on [repology.org](https://repology.org/project/pygments). **3** are ✅ on the latest upstream release, **46** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.20.0` | ⚠️ outdated |
-| Debian 14 | `2.20.0` | ⚠️ outdated |
-| Debian 13 | `2.18.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.19.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.17.2` | ⚠️ outdated |
-| Homebrew | `2.21.0` | ✅ latest |
+| 30d | 2026-11-18 | 0 | 0 | 117 | 1 | 14 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 177 | 1 | 17 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 265 | 1 | 22 | 1 |
+| last180d | 2026-06-21 | 1 | 45 | 345 | 3 | 36 | 77 |
+| 360d | 2025-12-23 | 2 | 111 | 378 | 30 | 44 | 189 |
+| last720d | 2024-12-28 | 5 | 150 | 422 | 66 | 77 | 319 |
 
 ## Improve this data
 
@@ -86,4 +73,4 @@ Install metadata for pygments lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T05:53:33Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:05:36Z._
