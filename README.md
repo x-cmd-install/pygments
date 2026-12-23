@@ -14,11 +14,11 @@ x install pygments
 
 ## Code insight
 
-Total: **179,885** lines of code across **447** files in the top 5 languages.
+Total: **180,461** lines of code across **451** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 121,108 | 6,066 | 9,713 | 405 |
+| Python | 121,673 | 6,292 | 9,842 | 409 |
 | ReStructuredText | 4,062 | 0 | 1,530 | 33 |
 | C | 3,973 | 815 | 577 | 6 |
 | Elisp | 3,725 | 572 | 571 | 1 |
@@ -43,39 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.21.0` (2026-08-17)
-- **Last commit**: 2026-09-27
+- **Last commit**: 2026-12-22
 
 ## Popularity
 
-- **Stars**: 2,233 · **Forks**: 1,030 · **Open issues**: 1,978 · **Contributors**: 781
+- **Stars**: 2,235 · **Forks**: 1,036 · **Open issues**: 1,978 · **Contributors**: 799
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 928 · **Open PRs**: 499 · **Closed issues**: 1519 · **Open issues**: 459 · **Commits**: 7276
+- **Releases**: 37 · **Merged PRs**: 929 · **Open PRs**: 454 · **Closed issues**: 1552 · **Open issues**: 426 · **Commits**: 7365
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 127 | 1 | 18 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 183 | 1 | 19 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 274 | 1 | 25 | 0 |
-| last180d | 2026-06-25 | 1 | 44 | 358 | 3 | 40 | 77 |
-| 360d | 2025-12-27 | 2 | 110 | 390 | 30 | 48 | 189 |
-| last720d | 2025-01-01 | 5 | 150 | 434 | 66 | 81 | 319 |
-
-## Distribution status
-
-Reported by **51** distros on [repology.org](https://repology.org/project/pygments). **3** are ✅ on the latest upstream release, **46** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.20.0` | ⚠️ outdated |
-| Debian 14 | `2.20.0` | ⚠️ outdated |
-| Debian 13 | `2.18.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.19.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.17.2` | ⚠️ outdated |
-| Homebrew | `2.21.0` | ✅ latest |
+| 30d | 2026-11-23 | 0 | 1 | 111 | 9 | 10 | 89 |
+| last60d | 2026-10-24 | 0 | 1 | 162 | 10 | 10 | 89 |
+| 90d | 2026-09-24 | 0 | 1 | 243 | 13 | 13 | 89 |
+| last180d | 2026-06-26 | 1 | 43 | 313 | 24 | 19 | 166 |
+| 360d | 2025-12-28 | 2 | 111 | 345 | 53 | 25 | 278 |
+| last720d | 2025-01-02 | 5 | 151 | 389 | 91 | 56 | 408 |
 
 ## Improve this data
 
@@ -86,4 +73,4 @@ Install metadata for pygments lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:35:18Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:56:21Z._
