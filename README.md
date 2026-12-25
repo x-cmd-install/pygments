@@ -14,11 +14,11 @@ x install pygments
 
 ## Code insight
 
-Total: **182,584** lines of code across **458** files in the top 5 languages.
+Total: **183,068** lines of code across **459** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 123,717 | 6,547 | 10,059 | 416 |
+| Python | 124,147 | 6,626 | 10,072 | 417 |
 | ReStructuredText | 4,090 | 0 | 1,535 | 33 |
 | C | 3,973 | 815 | 577 | 6 |
 | Elisp | 3,725 | 572 | 571 | 1 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.21.1` (2026-12-23)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 
 ## Popularity
 
-- **Stars**: 2,235 · **Forks**: 1,045 · **Open issues**: 1,979 · **Contributors**: 829
+- **Stars**: 2,236 · **Forks**: 1,061 · **Open issues**: 1,984 · **Contributors**: 839
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 988 · **Open PRs**: 389 · **Closed issues**: 1579 · **Open issues**: 400 · **Commits**: 7575
+- **Releases**: 38 · **Merged PRs**: 1008 · **Open PRs**: 401 · **Closed issues**: 1585 · **Open issues**: 399 · **Commits**: 7653
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 25 | 96 | 13 | 7 | 179 |
-| last60d | 2026-10-25 | 1 | 29 | 139 | 14 | 7 | 183 |
-| 90d | 2026-09-25 | 1 | 35 | 214 | 17 | 10 | 189 |
-| last180d | 2026-06-27 | 2 | 94 | 264 | 28 | 15 | 297 |
-| 360d | 2025-12-29 | 3 | 163 | 293 | 59 | 20 | 413 |
-| last720d | 2025-01-03 | 6 | 207 | 333 | 99 | 49 | 613 |
+| 30d | 2026-11-25 | 1 | 44 | 108 | 13 | 12 | 221 |
+| last60d | 2026-10-26 | 1 | 48 | 152 | 14 | 12 | 225 |
+| 90d | 2026-09-26 | 1 | 55 | 226 | 17 | 15 | 232 |
+| last180d | 2026-06-28 | 2 | 114 | 276 | 28 | 20 | 340 |
+| 360d | 2025-12-30 | 3 | 183 | 305 | 59 | 25 | 456 |
+| last720d | 2025-01-04 | 6 | 227 | 345 | 99 | 54 | 691 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for pygments lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:03:56Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:46:41Z._
