@@ -1,12 +1,57 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: pureos_byzantium
+  subrepo: byzantium/main
   srcname: pygments
   binnames:
     - python-pygments-doc
     - python3-pygments
   visiblename: pygments
-  version: 2.20.0
-  origversion: 2.20.0+dfsg-2
+  version: 2.7.1
+  origversion: 2.7.1+dfsg-2.1
+  status: outdated
+  maintainers:
+    - piotr@debian.org
+    - team+python@tracker.debian.org
+  categories:
+    - doc
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: pygments
+  binnames:
+    - python-pygments-doc
+    - python3-pygments
+  visiblename: pygments
+  version: 2.18.0
+  origversion: 2.18.0+dfsg-2+deb13u1
+  status: outdated
+  maintainers:
+    - piotr@debian.org
+    - team+python@tracker.debian.org
+  categories:
+    - doc
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: pygments
+  binnames:
+    - python-pygments-doc
+    - python3-pygments
+  visiblename: pygments
+  version: 2.14.0
+  origversion: 2.14.0+dfsg-1
+  status: outdated
+  maintainers:
+    - piotr@debian.org
+    - team+python@tracker.debian.org
+  categories:
+    - python
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: pygments
+  binnames:
+    - python-pygments-doc
+    - python3-pygments
+  visiblename: pygments
+  version: 2.18.0
+  origversion: 2.18.0+dfsg-2+deb13u1
   status: outdated
   maintainers:
     - piotr@debian.org
@@ -123,6 +168,21 @@
     - team+python@tracker.debian.org
   categories:
     - python
+- repo: parrot
+  subrepo: parrot/main
+  srcname: pygments
+  binnames:
+    - python-pygments-doc
+    - python3-pygments
+  visiblename: pygments
+  version: 2.18.0
+  origversion: 2.18.0+dfsg-2+deb13u1
+  status: outdated
+  maintainers:
+    - piotr@debian.org
+    - team+python@tracker.debian.org
+  categories:
+    - python
 - repo: debian_13
   subrepo: trixie/main
   srcname: pygments
@@ -213,10 +273,25 @@
     - team+python@tracker.debian.org
   categories:
     - python
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: pygments
+  binnames:
+    - python-pygments-doc
+    - python3-pygments
+  visiblename: pygments
+  version: 2.20.0
+  origversion: 2.20.0+dfsg-2
+  status: outdated
+  maintainers:
+    - piotr@debian.org
+    - team+python@tracker.debian.org
+  categories:
+    - python
 - repo: homebrew
   srcname: pygments
   visiblename: pygments
-  version: 2.21.0
+  version: 2.21.1
   origversion: null
   status: newest
   summary: Generic syntax highlighter
@@ -345,125 +420,13 @@
     - team+python@tracker.debian.org
   categories:
     - python
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: pygments
-  binnames:
-    - python-pygments-doc
-    - python3-pygments
-  visiblename: pygments
-  version: 2.18.0
-  origversion: 2.18.0+dfsg-2+deb13u1
-  status: outdated
-  maintainers:
-    - piotr@debian.org
-    - team+python@tracker.debian.org
-  categories:
-    - python
-- repo: parrot
-  subrepo: parrot/main
-  srcname: pygments
-  binnames:
-    - python-pygments-doc
-    - python3-pygments
-  visiblename: pygments
-  version: 2.18.0
-  origversion: 2.18.0+dfsg-2+deb13u1
-  status: outdated
-  maintainers:
-    - piotr@debian.org
-    - team+python@tracker.debian.org
-  categories:
-    - python
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: pygments
-  binnames:
-    - python-pygments-doc
-    - python3-pygments
-  visiblename: pygments
-  version: 2.7.1
-  origversion: 2.7.1+dfsg-2.1
-  status: outdated
-  maintainers:
-    - piotr@debian.org
-    - team+python@tracker.debian.org
-  categories:
-    - doc
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: pygments
-  binnames:
-    - python-pygments-doc
-    - python3-pygments
-  visiblename: pygments
-  version: 2.18.0
-  origversion: 2.18.0+dfsg-2+deb13u1
-  status: outdated
-  maintainers:
-    - piotr@debian.org
-    - team+python@tracker.debian.org
-  categories:
-    - doc
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: pygments
-  binnames:
-    - python-pygments-doc
-    - python3-pygments
-  visiblename: pygments
-  version: 2.14.0
-  origversion: 2.14.0+dfsg-1
-  status: outdated
-  maintainers:
-    - piotr@debian.org
-    - team+python@tracker.debian.org
-  categories:
-    - python
-- repo: raspbian_stable
-  subrepo: main
-  srcname: pygments
-  binnames:
-    - python-pygments-doc
-    - python3-pygments
-  visiblename: pygments
-  version: 2.18.0
-  origversion: 2.18.0+dfsg-2+deb13u1
-  status: outdated
-  maintainers:
-    - piotr@debian.org
-    - team+python@tracker.debian.org
-  categories:
-    - python
-- repo: raspbian_testing
-  subrepo: main
-  srcname: pygments
-  binnames:
-    - python-pygments-doc
-    - python3-pygments
-  visiblename: pygments
-  version: 2.20.0
-  origversion: 2.20.0+dfsg-2
-  status: outdated
-  maintainers:
-    - piotr@debian.org
-    - team+python@tracker.debian.org
-  categories:
-    - python
-- repo: salix_14_2
-  srcname: Pygments
-  visiblename: Pygments
-  version: 2.1.3
-  origversion: null
-  status: outdated
-  summary: Pygments (syntax highlighting package written in Python)
 - repo: solus
   srcname: pygments
   binname: pygments
   visiblename: pygments
   version: 2.21.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Pygments is a syntax highlighting package written in Python
   maintainers:
     - clint@eschberger.info
@@ -476,7 +439,7 @@
   visiblename: pygments
   version: 2.21.0
   origversion: null
-  status: newest
+  status: outdated
   summary: A syntax highlighting package written in Python
   maintainers:
     - rene@exactco.de
@@ -515,22 +478,6 @@
   categories:
     - python
 - repo: ubuntu_16_04
-  subrepo: xenial/main
-  srcname: pygments
-  binnames:
-    - python-pygments
-    - python3-pygments
-    - python-pygments-doc
-  visiblename: pygments
-  version: "2.1"
-  origversion: 2.1+dfsg-1
-  status: outdated
-  maintainers:
-    - piotr@debian.org
-    - python-modules-team@lists.alioth.debian.org
-  categories:
-    - python
-- repo: ubuntu_16_04
   subrepo: xenial-updates/main
   srcname: pygments
   binnames:
@@ -543,6 +490,22 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - python-modules-team@lists.alioth.debian.org
+  categories:
+    - python
+- repo: ubuntu_16_04
+  subrepo: xenial/main
+  srcname: pygments
+  binnames:
+    - python-pygments
+    - python3-pygments
+    - python-pygments-doc
+  visiblename: pygments
+  version: "2.1"
+  origversion: 2.1+dfsg-1
+  status: outdated
+  maintainers:
+    - piotr@debian.org
     - python-modules-team@lists.alioth.debian.org
   categories:
     - python
@@ -579,22 +542,6 @@
   categories:
     - python
 - repo: ubuntu_20_04
-  subrepo: focal-updates/main
-  srcname: pygments
-  binnames:
-    - python-pygments
-    - python3-pygments
-    - python-pygments-doc
-  visiblename: pygments
-  version: 2.3.1
-  origversion: 2.3.1+dfsg-1ubuntu2.2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - python-modules-team@lists.alioth.debian.org
-  categories:
-    - python
-- repo: ubuntu_20_04
   subrepo: focal/main
   srcname: pygments
   binnames:
@@ -610,19 +557,20 @@
     - python-modules-team@lists.alioth.debian.org
   categories:
     - python
-- repo: ubuntu_22_04
-  subrepo: jammy/main
+- repo: ubuntu_20_04
+  subrepo: focal-updates/main
   srcname: pygments
   binnames:
+    - python-pygments
     - python3-pygments
     - python-pygments-doc
   visiblename: pygments
-  version: 2.11.2
-  origversion: 2.11.2+dfsg-2
+  version: 2.3.1
+  origversion: 2.3.1+dfsg-1ubuntu2.2
   status: outdated
   maintainers:
-    - piotr@debian.org
-    - team+python@tracker.debian.org
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - python-modules-team@lists.alioth.debian.org
   categories:
     - python
 - repo: ubuntu_22_04
@@ -637,6 +585,21 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - team+python@tracker.debian.org
+  categories:
+    - python
+- repo: ubuntu_22_04
+  subrepo: jammy/main
+  srcname: pygments
+  binnames:
+    - python3-pygments
+    - python-pygments-doc
+  visiblename: pygments
+  version: 2.11.2
+  origversion: 2.11.2+dfsg-2
+  status: outdated
+  maintainers:
+    - piotr@debian.org
     - team+python@tracker.debian.org
   categories:
     - python
@@ -730,3 +693,40 @@
     - team+python@tracker.debian.org
   categories:
     - python
+- repo: raspbian_stable
+  subrepo: main
+  srcname: pygments
+  binnames:
+    - python-pygments-doc
+    - python3-pygments
+  visiblename: pygments
+  version: 2.18.0
+  origversion: 2.18.0+dfsg-2+deb13u1
+  status: outdated
+  maintainers:
+    - piotr@debian.org
+    - team+python@tracker.debian.org
+  categories:
+    - python
+- repo: raspbian_testing
+  subrepo: main
+  srcname: pygments
+  binnames:
+    - python-pygments-doc
+    - python3-pygments
+  visiblename: pygments
+  version: 2.20.0
+  origversion: 2.20.0+dfsg-2
+  status: outdated
+  maintainers:
+    - piotr@debian.org
+    - team+python@tracker.debian.org
+  categories:
+    - python
+- repo: salix_14_2
+  srcname: Pygments
+  visiblename: Pygments
+  version: 2.1.3
+  origversion: null
+  status: outdated
+  summary: Pygments (syntax highlighting package written in Python)
