@@ -47,35 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,238 · **Forks**: 1,107 · **Open issues**: 1,995 · **Contributors**: 964
+- **Stars**: 2,238 · **Forks**: 1,113 · **Open issues**: 1,995 · **Contributors**: 964
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 1307 · **Open PRs**: 188 · **Closed issues**: 1713 · **Open issues**: 282 · **Commits**: 8542
+- **Releases**: 38 · **Merged PRs**: 1307 · **Open PRs**: 194 · **Closed issues**: 1713 · **Open issues**: 282 · **Commits**: 8542
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 207 | 56 | 24 | 11 | 552 |
-| last60d | 2026-11-01 | 1 | 246 | 71 | 26 | 11 | 603 |
-| 90d | 2026-10-02 | 1 | 306 | 88 | 30 | 13 | 677 |
-| last180d | 2026-07-04 | 2 | 380 | 115 | 42 | 16 | 778 |
-| 360d | 2026-01-05 | 3 | 464 | 133 | 76 | 19 | 951 |
-| last720d | 2025-01-10 | 4 | 515 | 157 | 124 | 37 | 1522 |
-
-## Distribution status
-
-Reported by **51** distros on [repology.org](https://repology.org/project/pygments). **1** are ✅ on the latest upstream release, **48** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.20.0` | ⚠️ outdated |
-| Debian 14 | `2.20.0` | ⚠️ outdated |
-| Debian 13 | `2.18.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.19.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.17.2` | ⚠️ outdated |
-| Homebrew | `2.21.1` | ✅ latest |
+| 30d | 2026-12-02 | 1 | 205 | 62 | 24 | 11 | 552 |
+| last60d | 2026-11-02 | 1 | 245 | 77 | 26 | 11 | 603 |
+| 90d | 2026-10-03 | 1 | 302 | 93 | 30 | 13 | 677 |
+| last180d | 2026-07-05 | 2 | 376 | 121 | 42 | 16 | 778 |
+| 360d | 2026-01-06 | 3 | 464 | 137 | 76 | 19 | 951 |
+| last720d | 2025-01-11 | 4 | 515 | 163 | 124 | 37 | 1522 |
 
 ## Improve this data
 
@@ -86,4 +73,4 @@ Install metadata for pygments lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:02:26Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:36:15Z._
