@@ -2,28 +2,28 @@ about:
   description: "Pygments is a generic syntax highlighter written in Python"
   license: BSD-2-Clause
   homepage: http://pygments.org/
-  head: 20a546b
+  head: cff4e1a
   archived: false
   latestVersion: "2.21.1"
   latestRelease: "2.21.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:35:39Z
+  collectedAt: 2027-01-02T05:53:39Z
 timeline:
   created: 2019-08-31
-  lastCommit: 2026-12-27
+  lastCommit: 2027-01-01
   lastVersion: 2026-12-23
   lastRelease: 2026-12-23
   lastPrerelease: 
 popularity:
   star: 2238
   watcher: 39
-  fork: 1113
+  fork: 1119
   release: 38
   contributor: 964
-  pullRequest: 1827
+  pullRequest: 1833
   issue: 1995
 language:
-  Python: 5821345
+  Python: 5822344
   HTML: 139363
   Shell: 133139
   COBOL: 117432
@@ -123,71 +123,71 @@ language:
   Puppet: 130
   SourcePawn: 130
   Forth: 48
-totalBytes: 7664215
+totalBytes: 7665214
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 1
-    mergedPR: 205
-    openPR: 62
+    mergedPR: 204
+    openPR: 68
     closedIssue: 24
     openIssue: 11
-    commit: 552
+    commit: 553
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
-    mergedPR: 245
-    openPR: 77
+    mergedPR: 244
+    openPR: 83
     closedIssue: 26
     openIssue: 11
-    commit: 603
+    commit: 604
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 1
-    mergedPR: 302
-    openPR: 93
+    mergedPR: 300
+    openPR: 99
     closedIssue: 30
     openIssue: 13
-    commit: 677
+    commit: 678
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 2
-    mergedPR: 376
-    openPR: 121
+    mergedPR: 371
+    openPR: 127
     closedIssue: 42
     openIssue: 16
-    commit: 778
+    commit: 779
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 3
     mergedPR: 464
-    openPR: 137
+    openPR: 143
     closedIssue: 76
     openIssue: 19
-    commit: 951
+    commit: 952
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 4
     mergedPR: 515
-    openPR: 163
+    openPR: 169
     closedIssue: 124
     openIssue: 37
     commit: 1522
 total:
   release: 38
   mergedPR: 1307
-  openPR: 194
+  openPR: 200
   closedIssue: 1713
   openIssue: 282
-  commit: 8542
+  commit: 8543
 ---
 path: /home/runner/.x-repo/github.com/pygments/pygments
-collectedAt: 2027-01-01T06:35:47Z
+collectedAt: 2027-01-02T05:53:53Z
 loc:
   Python:
-    code: 144582
-    comments: 7311
-    blanks: 10934
+    code: 144588
+    comments: 7320
+    blanks: 10935
     files: 684
   ReStructuredText:
     code: 4216
@@ -891,14 +891,14 @@ loc:
     files: 4
   Text:
     code: 0
-    comments: 86344
-    blanks: 9755
-    files: 1520
+    comments: 86365
+    blanks: 9756
+    files: 1521
 total:
-  code: 203816
-  comments: 102136
-  blanks: 31798
-  files: 2677
+  code: 203822
+  comments: 102166
+  blanks: 31800
+  files: 2678
 ---
 date: "2026-11-30"
 repo:
